@@ -3,5 +3,5 @@ Welcome to the flask wiki!
 
 create venv in linux: `python3 -m venv your_virtual_environment_name`
 
-activate venv: source venv/bin/activate
+activate venv: `source venv/bin/activate`
 
